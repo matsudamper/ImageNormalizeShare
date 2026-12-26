@@ -10,10 +10,17 @@
         "org.jetbrains.kotlin.plugin.compose",
         "androidx.compose:compose-bom",
         "io.coil-kt.coil3:coil-compose",
-        "com.android.application",
         "actions/*"
       ],
       "automerge": true
+    },
+    {
+      "matchPackageNames": [
+        "agp",
+        "com.android.application",
+        "com.android.application:com.android.application.gradle.plugin"
+      ],
+      "enabled": false
     }
   ]
 }
